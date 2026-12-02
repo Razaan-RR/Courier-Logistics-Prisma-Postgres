@@ -1,0 +1,15 @@
+# Use this workspace to collaborate
+workspace:
+  id: 3c9465ba-3aa4-4349-87c8-bdb1d9b8fe53
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/Courier & Logistics: 45400614-020c2a30-fd11-477a-b0a1-8339968d6cdd
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/

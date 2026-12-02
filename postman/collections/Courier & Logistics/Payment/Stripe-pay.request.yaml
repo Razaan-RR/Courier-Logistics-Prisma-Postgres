@@ -1,0 +1,16 @@
+$kind: http-request
+url: https://courier-logistics-prisma-postgres.vercel.app/api/v1/payments
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"shipmentId\": \"3b405065-20f0-4398-bdae-03af39164463\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0voo}}"
+settings: {}
+order: 1000

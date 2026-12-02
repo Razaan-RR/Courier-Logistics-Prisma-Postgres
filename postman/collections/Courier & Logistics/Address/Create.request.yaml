@@ -1,0 +1,28 @@
+$kind: http-request
+url: https://courier-logistics-prisma-postgres.vercel.app/api/v1/addresses
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"label\": \"Office\",\r
+
+    \  \"addressLine\": \"House 13, Road 3, Mohammadpur\",\r
+
+    \  \"city\": \"Dhaka\",\r
+
+    \  \"district\": \"Dhaka\",\r
+
+    \  \"postalCode\": \"1205\",\r
+
+    \  \"lat\": 24.7465,\r
+
+    \  \"lon\": 91.3760\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0voo}}"
+settings: {}
+order: 1000

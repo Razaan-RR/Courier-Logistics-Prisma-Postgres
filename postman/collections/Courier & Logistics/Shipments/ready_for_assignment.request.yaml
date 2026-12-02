@@ -1,0 +1,28 @@
+$kind: http-request
+url: https://courier-logistics-prisma-postgres.vercel.app/api/v1/shipments/3b405065-20f0-4398-bdae-03af39164463/ready-for-assignment
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"success\": true,\r
+
+    \  \"message\": \"Shipment is ready for assignment\",\r
+
+    \  \"data\": {\r
+
+    \    \"id\": \"3b405065-20f0-4398-bdae-03af39164463\",\r
+
+    \    \"trackingNumber\": \"CLP057844909480\",\r
+
+    \    \"status\": \"READY_FOR_ASSIGNMENT\"\r
+
+    \  }\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0xb3}}"
+settings: {}
+order: 8000

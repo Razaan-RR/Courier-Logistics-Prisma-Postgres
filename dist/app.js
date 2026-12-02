@@ -9,6 +9,7 @@ import apiRouter from './routes/index.js';
 import { stripeWebhook } from './controllers/payment-webhook.controller.js';
 import cookieParser from 'cookie-parser';
 const app = express();
+app.set('trust proxy', 1);
 app.use(cookieParser());
 app.use(helmet());
 app.use(cors({
@@ -23,6 +24,9 @@ app.use(rateLimit({
     limit: 100,
     standardHeaders: 'draft-8',
     legacyHeaders: false,
+    validate: {
+        forwardedHeader: false,
+    },
 }));
 app.use('/api/v1', apiRouter);
 app.use(errorHandler);

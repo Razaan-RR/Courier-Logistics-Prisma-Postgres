@@ -1,0 +1,12 @@
+$kind: http-request
+url: https://courier-logistics-prisma-postgres.vercel.app/api/v1/payments
+method: GET
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0voo}}"
+settings: {}
+order: 2000

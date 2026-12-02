@@ -1,0 +1,34 @@
+$kind: http-request
+url: https://courier-logistics-prisma-postgres.vercel.app/api/v1/auth/login
+method: POST
+body:
+  type: json
+  content: "// {\r
+
+    //   \"email\": \"customer@example.com\",\r
+
+    //   \"password\": \"Password123!\"\r
+
+    // }\r
+
+    \r
+
+    // {\r
+
+    //   \"email\": \"admin.test@example.com\",\r
+
+    //   \"password\": \"AdminPassword123!\"\r
+
+    // }\r
+
+    \r
+
+    {\r
+
+    \  \"email\": \"courier.test@example.com\",\r
+
+    \  \"password\": \"CourierPassword123!\"\r
+
+    }"
+settings: {}
+order: 2000

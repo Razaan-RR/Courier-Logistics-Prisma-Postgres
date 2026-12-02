@@ -1,0 +1,12 @@
+$kind: http-request
+url: https://courier-logistics-prisma-postgres.vercel.app/api/v1/shipments/3b405065-20f0-4398-bdae-03af39164463/out-for-delivery
+method: POST
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0y3h}}"
+settings: {}
+order: 13000

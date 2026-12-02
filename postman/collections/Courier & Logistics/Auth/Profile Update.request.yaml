@@ -1,0 +1,16 @@
+$kind: http-request
+url: https://courier-logistics-prisma-postgres.vercel.app/api/v1/users/me
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Test Courier 2\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_12py}}"
+settings: {}
+order: 4000
